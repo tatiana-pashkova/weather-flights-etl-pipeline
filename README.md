@@ -9,7 +9,7 @@ Gans is a fictional e-scooter-sharing company. One of its operational challenges
 
 This project builds a simple data pipeline that collects external data that could later help support scooter redistribution decisions.
 
-Read a Medium post about this project here: https://medium.com/@tatianapashkova/what-problem-am-i-trying-to-solve-data-engineering-and-goal-setting-36b9ab73d3c7
+Read a Medium post about this project [here](https://medium.com/@tatianapashkova/what-problem-am-i-trying-to-solve-data-engineering-and-goal-setting-36b9ab73d3c7)
 
 ## Goal
 
